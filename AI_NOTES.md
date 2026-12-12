@@ -42,3 +42,14 @@ I have included how I noticed each mistake, what was changed, and what I learned
 
 **What I learned:** I should understand what is included in a performance measurement before comparing results.
 
+## Decisions against the AI
+
+### Decision: Use the same latency measurement for both versions
+
+**What Claude suggested:** Claude suggested keeping the existing timing methods because the difference was small and would not significantly affect the results.
+
+**What I decided:** I decided to measure both versions in the same way so the comparison would be fair.
+
+**Why I decided this:** I didn't want one version to have an advantage because of how its response time was measured. Both versions should be tested using the same conditions.
+
+**Result:** I added two measurements: `latency_s` for the LLM call and `total_latency_s` for the complete question, and documented the difference in the README.

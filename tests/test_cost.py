@@ -169,3 +169,15 @@ def test_error_row_from_failed_request_cannot_be_costed():
 def test_cost_rejects_model_without_verified_price():
     with pytest.raises(ValueError, match="no verified price"):
         cost_usd(10, 5, model="qwen/qwen3.8-27b")
+
+
+def test_small_model_has_its_own_verified_price():
+    # https://console.groq.com/docs/model/openai/gpt-oss-20b, verified 2026-12-12
+    assert cost_usd(1_000_000, 1_000_000, 500_000, model="openai/gpt-oss-20b") == \
+        pytest.approx(0.5 * 0.17 + 0.5 * 0.09 + 0.36)
+
+
+def test_row_priced_by_its_own_model_small_vs_big():
+    small = row_cost_usd(_row(model="openai/gpt-oss-20b"))
+    big = row_cost_usd(_row(model=M))
+    assert 0 < small < big

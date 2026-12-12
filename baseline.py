@@ -35,10 +35,11 @@ class LLMReply(tuple):
     def __getnewargs__(self):  # lets copy, deepcopy and pickle rebuild it
         return (*self, self.cached_input_tokens, self.model)
 
-def call_llm(system, user):
+def call_llm(system, user, model=None):
     """Plug in your provider here (Claude, OpenAI, Gemini, Groq...).
     Must return: (answer_text, input_tokens, output_tokens).
-    Most provider responses include token usage; use those numbers."""
+    Most provider responses include token usage; use those numbers.
+    model: optional override for brewbuddy.py's routing; the baseline never passes it."""
     global _client
     if _client is None:  # created lazily so tests can import this module without a key
         key = os.getenv("GROQ_API_KEY")
@@ -47,7 +48,7 @@ def call_llm(system, user):
         # no SDK retries: their waits would land inside the latency timer; runner.py retries instead
         _client = Groq(api_key=key, max_retries=0)
     resp = _client.chat.completions.create(
-        model=MODEL,
+        model=model or MODEL,
         temperature=0,
         messages=[{"role": "system", "content": system},
                   {"role": "user", "content": user}],

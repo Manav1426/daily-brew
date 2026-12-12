@@ -1,0 +1,68 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876501934,2026-11-17T14:22:48,email,where is my order??,open
+T504,9876558082,2026-11-18T12:46:37,whatsapp,kab aayega mera order?,open
+T505,9876543719,2026-11-18T15:12:07,whatsapp,Please share the tracking link,closed
+T506,9876559638,2026-11-18T20:00:14,email,Please share the tracking link,open
+T507,9876525313,2026-11-18T22:15:56,email,"Order not delivered yet, please check",closed
+T508,9876500221,2026-11-19T01:47:08,whatsapp,Please share the tracking link,open
+T509,9876583507,2026-11-19T05:52:11,email,"Order not delivered yet, please check",closed
+T510,9876558082,2026-11-19T18:00:15,email,Tracking link is not updating,open
+T511,9876542487,2026-11-20T02:48:47,whatsapp,Please share the tracking link,closed
+T512,9876551856,2026-11-20T04:13:27,email,kab aayega mera order?,open
+T513,9876536421,2026-11-20T04:47:00,email,kab aayega mera order?,closed
+T514,9876534760,2026-11-20T11:53:42,whatsapp,where is my order??,open
+T515,9876520374,2026-11-20T12:09:20,whatsapp,It says delivered but I didn't get it,closed
+T516,9876543719,2026-11-20T23:20:14,whatsapp,Please share the tracking link,open
+T517,9876569822,2026-11-21T06:49:45,email,Please share the tracking link,open
+T518,9876530828,2026-11-21T08:56:59,whatsapp,where is my order??,open
+T519,9876598994,2026-11-21T13:29:51,email,Can I change my delivery address?,closed
+T520,9876501267,2026-11-21T23:46:05,whatsapp,Please share the tracking link,closed
+T521,9876509016,2026-11-22T04:16:54,whatsapp,Tracking link is not updating,open
+T522,9876512224,2026-11-22T13:48:14,email,kab aayega mera order?,closed
+T523,9876588259,2026-11-22T16:45:29,email,Can I change my delivery address?,open
+T524,9876525313,2026-11-22T23:07:58,whatsapp,Any update??,open
+T525,9876573563,2026-11-23T00:55:59,email,"Order not delivered yet, please check",open
+T526,9876532591,2026-11-23T04:51:58,email,One bottle arrived leaking,open
+T527,9876585477,2026-11-23T09:57:51,email,Please share the tracking link,open
+T528,9876505229,2026-11-23T11:17:46,email,Can I change my delivery address?,open
+T529,9876553883,2026-11-23T14:42:28,whatsapp,Can I change my delivery address?,closed
+T530,9876552772,2026-11-23T23:22:17,email,Can I change my delivery address?,closed
+T531,9876536500,2026-11-24T00:01:36,whatsapp,One bottle arrived leaking,closed
+T532,9876536421,2026-11-24T03:56:31,whatsapp,Tracking link is not updating,open
+T533,9876530828,2026-11-24T04:28:29,whatsapp,Any update??,open
+T534,9876539363,2026-11-24T05:57:40,whatsapp,kab aayega mera order?,closed
+T535,9876579818,2026-11-24T07:04:42,whatsapp,"Order not delivered yet, please check",open
+T536,9876525313,2026-11-24T12:40:35,email,kab aayega mera order?,open
+T537,9876503101,2026-11-24T12:49:28,email,Tracking link is not updating,open
+T538,9876532493,2026-11-24T13:41:26,email,Please share the tracking link,open
+T539,9876509016,2026-11-24T14:08:27,whatsapp,Any update??,open
+T540,9876551876,2026-11-24T16:45:12,whatsapp,Please share the tracking link,open
+T541,9876516683,2026-11-24T18:03:48,whatsapp,It says delivered but I didn't get it,open
+T542,9876552386,2026-11-24T19:19:44,email,One bottle arrived leaking,open
+T543,9876571426,2026-11-24T22:18:05,whatsapp,where is my order??,open
+T544,9876582397,2026-11-24T23:52:08,email,One bottle arrived leaking,open
+T545,9876523405,2026-11-25T04:38:55,email,Can I change my delivery address?,closed
+T546,9876508326,2026-11-25T08:46:35,email,Please share the tracking link,open
+T547,9876536434,2026-11-25T09:28:18,whatsapp,Can I change my delivery address?,open
+T548,9876514168,2026-11-25T09:48:14,whatsapp,"Order not delivered yet, please check",closed
+T549,9876543540,2026-11-25T14:22:18,whatsapp,where is my order??,closed
+T550,9876552743,2026-11-25T17:18:08,email,It says delivered but I didn't get it,closed
+T551,9876530982,2026-11-25T17:48:38,email,where is my order??,closed
+T552,9876534760,2026-11-25T23:06:07,whatsapp,Can I change my delivery address?,open
+T553,9876505482,2026-11-25T23:29:58,email,It says delivered but I didn't get it,open
+T554,9876574364,2026-11-26T03:54:23,whatsapp,"Order not delivered yet, please check",open
+T555,9876536434,2026-11-26T04:44:09,whatsapp,Any update??,open
+T556,9876536500,2026-11-26T05:54:51,whatsapp,It says delivered but I didn't get it,open
+T557,9876503101,2026-11-26T06:16:31,whatsapp,kab aayega mera order?,open
+T558,9876500053,2026-11-26T07:54:34,email,It says delivered but I didn't get it,open
+T559,9876561348,2026-11-26T08:30:13,email,kab aayega mera order?,open
+T560,9876552743,2026-11-26T08:39:04,whatsapp,Any update??,open
+T561,9876529154,2026-11-26T11:07:02,whatsapp,One bottle arrived leaking,open
+T562,9876581183,2026-11-26T12:29:07,email,where is my order??,closed
+T563,9876504117,2026-11-26T13:22:21,email,Please share the tracking link,closed
+T564,9876561348,2026-11-26T15:59:07,whatsapp,kab aayega mera order?,open
+T565,9876555333,2026-11-26T16:50:20,whatsapp,Please share the tracking link,open
+T566,9876510328,2026-11-26T20:14:34,whatsapp,Can I change my delivery address?,open
+T567,9876559470,2026-11-26T23:03:36,email,Tracking link is not updating,open

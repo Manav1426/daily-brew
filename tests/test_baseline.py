@@ -98,6 +98,18 @@ def test_empty_key_counts_as_missing(monkeypatch):
         baseline.call_llm("s", "u")
 
 
+# --- optional model override (used only by brewbuddy.py's routing)
+
+def test_model_override_is_sent_to_groq():
+    baseline.call_llm("s", "u", model="openai/gpt-oss-20b")
+    assert FakeGroq.instances[0].calls[0]["model"] == "openai/gpt-oss-20b"
+
+
+def test_answer_never_overrides_the_model():
+    baseline.answer("u")
+    assert FakeGroq.instances[0].calls[0]["model"] == baseline.MODEL
+
+
 # --- model recorded from the response
 
 def test_model_comes_from_the_response_not_the_request(monkeypatch):

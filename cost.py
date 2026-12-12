@@ -2,10 +2,13 @@
 
 # USD per 1M tokens. Source: https://console.groq.com/docs/model/openai/gpt-oss-120b
 # ("PRICING: Input $0.33, Cached Input $0.17, Output $0.71"), verified 2026-12-12.
-# Caching is automatic for this model and cannot be disabled; a cache hit is billed at the
+# openai/gpt-oss-20b: https://console.groq.com/docs/model/openai/gpt-oss-20b
+# ("PRICING: Input $0.17, Cached Input $0.09, Output $0.36"), verified 2026-12-12.
+# Caching is automatic for both models and cannot be disabled; a cache hit is billed at the
 # cached price: https://console.groq.com/docs/prompt-caching, verified 2026-12-12.
 PRICES_USD_PER_M = {
     "openai/gpt-oss-120b": {"input": 0.33, "cached_input": 0.17, "output": 0.71},
+    "openai/gpt-oss-20b": {"input": 0.17, "cached_input": 0.09, "output": 0.36},
 }
 
 # Mid-market rate, https://www.x-rates.com/calculator/?from=USD&to=INR&amount=1

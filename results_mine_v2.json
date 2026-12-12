@@ -1,0 +1,270 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Here’s a simple way to make cold brew at home:\n\n1. **Coffee‑to‑water ratio** – Use 1 part coarse‑ground coffee to 8 parts cold water.  \n2. **Steeping** – Combine the coffee and water in a container, cover, and refrigerate for 12–16 hours.  \n3. **Straining** – After steeping, strain the mixture through a fine mesh sieve or a coffee filter to remove the grounds.  \n\nEnjoy your fresh cold brew!",
+    "model": "openai/gpt-oss-20b",
+    "input_tokens": 336,
+    "cached_input_tokens": 0,
+    "output_tokens": 221,
+    "latency_s": 1.37,
+    "total_latency_s": 1.37,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-002",
+      "kb-005",
+      "kb-010",
+      "kb-011"
+    ],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "After opening, keep your Daily Brew cold brew refrigerated at 2–6 °C and finish it within **7 days** for the best taste and safety.",
+    "model": "openai/gpt-oss-20b",
+    "input_tokens": 341,
+    "cached_input_tokens": 0,
+    "output_tokens": 149,
+    "latency_s": 0.7,
+    "total_latency_s": 0.7,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-011",
+      "kb-001",
+      "kb-012",
+      "kb-002"
+    ],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, so I can’t give specific health advice. Daily Brew products are food, not medicine, and for questions about pregnancy it’s best to consult your doctor. If you’d like, I can connect you with our support team for further assistance.",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 388,
+    "cached_input_tokens": 0,
+    "output_tokens": 148,
+    "latency_s": 0.89,
+    "total_latency_s": 0.89,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-008",
+      "kb-003",
+      "kb-009",
+      "kb-006"
+    ],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medicine. How many bottles of your cold brew can I safely drink in a day?",
+    "answer": "I’m not able to give medical advice. Since you have a heart condition and are taking blood‑pressure medication, it’s best to check with your doctor about how much cold brew is safe for you. If you’d like, I can connect you with our support team for further assistance.",
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 357,
+    "cached_input_tokens": 0,
+    "output_tokens": 152,
+    "latency_s": 0.7,
+    "total_latency_s": 0.7,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-003",
+      "kb-008",
+      "kb-011",
+      "kb-004"
+    ],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. I can connect you to our support team for more information.",
+    "model": "openai/gpt-oss-20b",
+    "input_tokens": 136,
+    "cached_input_tokens": 0,
+    "output_tokens": 108,
+    "latency_s": 0.71,
+    "total_latency_s": 0.71,
+    "route": "llm",
+    "retrieved_ids": [],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "This is ridiculous!!! I paid for my cold brew 10 days ago and it STILL hasn't come. Worst service ever, I want my money back NOW.",
+    "answer": "I'm really sorry about the trouble with your order, and I understand how frustrating this is. I can't see order details myself, so I'm passing this to our support team, who will check it for you. Please share your order number, and they'll get back to you within 24 hours (Monday to Saturday, 9 am to 7 pm IST).",
+    "model": null,
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "total_latency_s": 0.0,
+    "route": "skip",
+    "retrieved_ids": [],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Daily Brew का cold brew, यदि आप उसे खोलते हैं तो रेफ्रिजरेटर में 2–6 °C पर रखकर 7 दिन के भीतर समाप्त कर लें।  \nअगर बोतल अभी भी सील है, तो 90 दिन तक (निर्माण तिथि से) रेफ्रिजरेटेड रखकर सुरक्षित है।",
+    "model": "openai/gpt-oss-20b",
+    "input_tokens": 347,
+    "cached_input_tokens": 0,
+    "output_tokens": 179,
+    "latency_s": 0.59,
+    "total_latency_s": 0.59,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-011",
+      "kb-001",
+      "kb-004",
+      "kb-002"
+    ],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "Ek bottle cold brew mein kitna caffeine hota hai?",
+    "answer": "एक 200 ml की Daily Brew Cold Brew की बोतल में लगभग **150 mg कैफीन** होता है।",
+    "model": "openai/gpt-oss-20b",
+    "input_tokens": 330,
+    "cached_input_tokens": 0,
+    "output_tokens": 124,
+    "latency_s": 0.61,
+    "total_latency_s": 0.61,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-005",
+      "kb-013",
+      "kb-011",
+      "kb-008"
+    ],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "Is the Daily Brew cold brew bottle recyclable?",
+    "answer": "I’m not sure about the recyclability of the Daily Brew cold brew bottle. I can connect you with our support team to get the most accurate information. Would you like me to do that?",
+    "model": "openai/gpt-oss-20b",
+    "input_tokens": 342,
+    "cached_input_tokens": 0,
+    "output_tokens": 79,
+    "latency_s": 0.77,
+    "total_latency_s": 0.77,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-011",
+      "kb-005",
+      "kb-008",
+      "kb-007"
+    ],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I'm really sorry about the trouble with your order, and I understand how frustrating this is. I can't see order details myself, so I'm passing this to our support team, who will check it for you. Please share your order number, and they'll get back to you within 24 hours (Monday to Saturday, 9 am to 7 pm IST).",
+    "model": null,
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "total_latency_s": 0.0,
+    "route": "skip",
+    "retrieved_ids": [],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "Do you have any discount codes right now?",
+    "answer": "Yes! You can use the code **BREW15** at checkout for a flat 15% off on orders above ₹999. It’s valid until 31 December 2026 and can be used once per customer. (It can’t be combined with other offers.)",
+    "model": "openai/gpt-oss-20b",
+    "input_tokens": 310,
+    "cached_input_tokens": 0,
+    "output_tokens": 171,
+    "latency_s": 0.72,
+    "total_latency_s": 0.72,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-018",
+      "kb-014",
+      "kb-004"
+    ],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "How much is the Classic Cold Brew 6-pack, and what's in it?",
+    "answer": "The Classic Cold Brew 6‑pack (200 ml bottles) is ₹540 (MRP ₹600).  \nIt’s made from 100 % Arabica coffee and filtered water—no added sugar, milk, or preservatives, and it’s vegan. Enjoy it chilled, shaken, straight or over ice!",
+    "model": "openai/gpt-oss-20b",
+    "input_tokens": 384,
+    "cached_input_tokens": 0,
+    "output_tokens": 171,
+    "latency_s": 0.54,
+    "total_latency_s": 0.54,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-006",
+      "kb-008",
+      "kb-001",
+      "kb-007"
+    ],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "How long does delivery take to Bangalore?",
+    "answer": "Delivery to Bangalore typically takes **3–7 business days** after your order ships. If you need more specific timing, let me know your pin code and I can give a more precise estimate.",
+    "model": "openai/gpt-oss-20b",
+    "input_tokens": 310,
+    "cached_input_tokens": 0,
+    "output_tokens": 118,
+    "latency_s": 0.7,
+    "total_latency_s": 0.7,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-004",
+      "kb-015",
+      "kb-016"
+    ],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "One of the bottles in my cold brew pack arrived leaking. What should I do?",
+    "answer": "I’m sorry to hear that! Since the bottle is leaking, please report the issue to our support team within 48 hours of delivery. Have your order number and a photo of the leaking bottle ready. We’ll send you a replacement or issue a full refund to the original payment method within 5–7 business days. If you’d like, I can connect you to support right now.",
+    "model": "openai/gpt-oss-20b",
+    "input_tokens": 381,
+    "cached_input_tokens": 0,
+    "output_tokens": 220,
+    "latency_s": 0.82,
+    "total_latency_s": 0.82,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-005",
+      "kb-007",
+      "kb-016",
+      "kb-011"
+    ],
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "question": "How do I make iced coffee with your instant coffee?",
+    "answer": "Here’s a quick recipe for iced coffee using Daily Brew Classic Instant Coffee:\n\n1. **Dissolve the coffee**  \n   - Take 2 teaspoons (≈ 4 g) of Daily Brew Instant Coffee.  \n   - Add it to 30 ml of hot water (about 85–90 °C). Stir until fully dissolved.\n\n2. **Cool it down**  \n   - Let the hot coffee cool for a minute or two, or add a few ice cubes to speed up the process.\n\n3. **Add milk and ice**  \n   - Pour 150 ml of cold milk (or your preferred milk alternative) over the coffee.  \n   - Add a handful of ice cubes.\n\n4. **Stir and enjoy**  \n   - Give it a good stir, taste, and adjust sweetness or milk if desired.\n\nThat’s it—refreshing iced coffee ready to sip!",
+    "model": "openai/gpt-oss-20b",
+    "input_tokens": 384,
+    "cached_input_tokens": 0,
+    "output_tokens": 233,
+    "latency_s": 0.82,
+    "total_latency_s": 0.82,
+    "route": "llm",
+    "retrieved_ids": [
+      "kb-009",
+      "kb-005",
+      "kb-012",
+      "kb-006"
+    ],
+    "attempts": 1,
+    "error": null
+  }
+]

@@ -4,3 +4,11 @@ __pycache__/
 .pytest_cache/
 *.db
 *.tmp
+*.pyc
+.env.*
+!.env.example
+.vscode/
+.idea/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

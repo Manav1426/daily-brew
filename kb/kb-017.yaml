@@ -1,0 +1,3 @@
+- id: kb-017
+  topic: orders
+  text: An order can be cancelled for free before it ships. Once it has shipped, it cannot be cancelled; contact the support team for help.
